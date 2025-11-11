@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/navigation_menu_2.css">
+</head>
+<body>
+    <div class="nav_bar">
+        <div class="container">
+            <div class="logo">LOGO</div>
+            <ul class="nav_list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="login_btn"><a href="#">Login</a></div>
+            
+            <div class="menu_toggle"><img src="./assets/menu.png" alt=""></div>
+        </div>
+    </div>
+    
+    <script>
+        let menu_toggle=document.querySelector('.menu_toggle img');
+        let nav_list=document.querySelector('.nav_list');
+        let nav_bar=document.querySelector('.nav_bar');
+
+        menu_toggle.addEventListener('click', () => {
+        nav_list.classList.toggle('active'); 
+        });
+
+        menu_toggle.addEventListener('click', () => {
+        nav_bar.classList.toggle('active'); 
+        });
+
+    </script>
+</body>
+</html>
